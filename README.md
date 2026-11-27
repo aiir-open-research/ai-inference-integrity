@@ -49,7 +49,15 @@ Commercial API evaluation is a conditional later stage for ecological validity, 
 
 ## Open invitation
 
-We welcome independent researchers interested in statistical inverse problems, information theory, ML systems, AI evaluation, cryptographic verification, reproducibility, and research ethics. Critical reviews and counterexamples are particularly welcome. Use [Issues](https://github.com/friendly-neighborhood-coding-man/ai-inference-integrity/issues) to propose questions or review the methodology.
+We welcome independent researchers interested in statistical inverse problems, information theory, ML systems, AI evaluation, cryptographic verification, reproducibility, and research ethics. Critical reviews and counterexamples are particularly welcome.
+
+### How to engage
+
+- [Theory: observational equivalence and non-identifiability](https://github.com/friendly-neighborhood-coding-man/ai-inference-integrity/issues/1) — propose a definition, proof, or counterexample.
+- [Systems: serving nuisance variables](https://github.com/friendly-neighborhood-coding-man/ai-inference-integrity/issues/2) — suggest a confound or experimental control.
+- [Literature: missing prior work and counterexamples](https://github.com/friendly-neighborhood-coding-man/ai-inference-integrity/issues/3) — share even one relevant reference.
+
+A short comment is a useful contribution; no commitment to join the project is required. For document revisions, see [Contributing](CONTRIBUTING.md).
 
 This initiative is at the proposal stage. No experimental results, confirmed novelty, institutional endorsement, or provider approval are claimed. The protocol and governance are open to review before confirmatory experiments.
 
