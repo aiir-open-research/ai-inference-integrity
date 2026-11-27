@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If referencing this research proposal, please cite the repository and identify the exact commit reviewed."
+title: "AI Inference Integrity Research (AIIR): Observability and Identifiability of Inference States in Black-Box AI Systems"
+type: software
+authors:
+  - name: "AI Inference Integrity Research (AIIR)"
+repository-code: "https://github.com/friendly-neighborhood-coding-man/ai-inference-integrity"
+version: "0.2-draft"
+abstract: "Open research proposal on the statistical identifiability and fundamental limits of latent inference states from black-box observations. No experimental results are claimed."
